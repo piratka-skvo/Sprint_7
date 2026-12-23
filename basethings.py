@@ -2,7 +2,7 @@ import requests
 import random
 import string
 
-BASE_URL = "https://qa-scooter.praktikum-services.ru" # базовый url
+BASE_URL = "https://qa-scooter.education-services.ru" # базовый url
 COURIER_URL = f"{BASE_URL}/api/v1/courier" #ручка создания курьера
 LOGIN_URL = f"{BASE_URL}/api/v1/courier/login" #ручка логин курьера
 ORDERS_URL = f"{BASE_URL}/api/v1/orders" #ручка получения списка заказов
